@@ -1,0 +1,1355 @@
+
+对不起	Excuse me!	
+什么事？	Yes?	
+这是您的手提包吗？	Is this your handbag?	
+对不起，请再说一遍。	Pardon?	
+这是您的手提包吗？	Is this your handbag?	
+是的，是我的。	Yes, it is.	
+非常感谢！	Thank you very much.	
+请把我的大衣和伞拿给我。	My coat and my umbrella please.	
+这是我（寄存东西）的牌子。	Here is my ticket.	
+谢谢，先生。	Thank you, sir.	
+是5号。	Number five.	
+这是您的伞和大衣	Here's your umbrella and your coat.	
+这不是我的伞。	This is not my umbrella.	
+对不起，先生。	Sorry sir.	
+这把伞是您的吗？	Is this your umbrella?	
+不，不是！	No, it isn't.	
+这把是吗？	Is this it?	
+是，是这把	Yes, it is.	
+非常感谢	Thank you very much.	
+早上好。	Good morning.	
+早上好，布莱克先生。	Good morning, Mr. Blake.	
+这位是索菲娅.杜邦小姐。	This is Miss Sophie Dupont.	
+索菲娅是个新学生。	Sophie is a new student.	
+她是法国人。	She is French.	
+索菲娅，这位是汉斯。	Sophie, this is Hans.	
+他是德国人。	He is German.	
+很高兴见到你。	Nice to meet you.	
+这位是直子。	And this is Naoko.	
+她是日本人。	She's Japanese.	
+很高兴见到你。	Nice to meet you.	
+这位是昌宇。	And this is Chang-woo.	
+他是韩国人。	He's Korean.	
+很高兴见到你。	Nice to meet you.	
+这位是鲁明。	And this is Luming.	
+他是中国人。	He is Chinese.	
+很高兴见到你。	Nice to meet you.	
+这位是晓惠。	And this is Xiaohui.	
+她也是中国人。	She's Chinese, too.	
+很高兴见到你。	Nice to meet you.	
+罗伯特是做什么工作的？	What is Robert's job?	
+我是个新学生，	I am a new student.	
+我的名字叫罗伯特。	My name's Robert.	
+很高兴见到你。	Nice to meet you.	
+我的名字叫索菲娅。	My name's Sophie.	
+你是法国人吗？	Are you French?	
+是的，我是法国人。	Yes, I am.	
+你也是法国人吗？	Are you French too?	
+不，我不是。	No, I am not.	
+你是哪国人？	What nationality are you?	
+我是意大利人。	I'm Italian.	
+你是教师吗？	Are you a teacher?	
+不，我不是。	No, I'm not.	
+你是做什么工作的？	What's your job?	
+我是电脑录入员。	I'm a keyboard operator.	
+你是做什么工作的？	What's your job?	
+我是工程师。	I'm an engineer.	
+埃玛身体好吗？	How is Emma?	
+你好，海伦	Hello, Helen.	
+你好，史蒂文	Hi, Steven.	
+你今天好吗？	How are you today?	
+很好，谢谢你。你好吗？	I'm very well, thank you. And you?	
+很好，谢谢。	I'm fine, thanks.	
+托尼好吗？	How is Tony?	
+他很好，谢谢。埃玛好吗？	He's fine, thanks. How's Emma?	
+她也很好，海伦。	She's very well, too, Helen.	
+再见，海伦。	Goodbye, Helen.	
+见到你真高兴。	Nice to see you.	
+我见到你也很高兴，史蒂文。	Nice to see you, too, Steven.Goodbye.	
+谁的衬衣是白色的？	Whose shirt is white?	
+那是谁的衬衫？	Whose shirt is that?	
+戴夫， 这是你的衬衫吗？	Is this your shirt, Dave?	
+不， 先生。	No. Sir.	
+这不是我的衬衫。	It's not my shirt.	
+这是我的衬衫。	This is my shirt.	
+我的衬衫是蓝色的。	My shirt's blue.	
+这件衬衫是蒂姆的吗？	Is this shirt Tim's?	
+也许是，先生。	Perhaps it is, sir.	
+蒂姆的衬衫是白色的。	Tim's shirt's white.	
+蒂姆！	Tim!	
+什么事，先生。	Yes, sir?	
+这是你的衬衫吗？	Is this your shirt?	
+是的，先生。	Yes, sir.	
+给你。 接着！	Here you are. Catch!	
+谢谢您，先生。	Thank you, sir.	
+安娜的帽子是什么颜色的？	What colour is Anna's hat?	
+你的新边衣裙是什么颜色的？	What colour's your new dress?	
+是绿色的。	It's green.	
+到楼上来看看吧。	Come upstairs and see it.	
+谢谢。	Thank you.	
+瞧，	Look!	
+就是这件。	Here it is!	
+这件连衣裙真好，	That's a nice dress.	
+真漂亮。	It's very smart.	
+我的帽子也是新的。	My hat's new, too.	
+是什么颜色的？	What colour is it?	
+一样的颜色，	It's the same colour.	
+也是绿的。	It's green, too.	
+真是一顶可爱的帽子！	That is a lovely hat!	
+海关官员有什么疑问吗？	Is there a problem with the Customs officer?	
+你们是瑞典人吗？	Are you Swedish?	
+不，我们不是瑞典人。	No, we are not.	
+我们是丹麦人。	We are Danish.	
+你们的朋友也是丹麦人吗？	Are your friends Danish, too?	
+不，他们不是丹麦人。	No, they aren't.	
+他们是挪威人。	They are Norwegian.	
+请出示们的护照。	Your passports, please.	
+给您。	Here they are.	
+这些是你们的箱子吗？	Are these your cases?	
+不，不是。	No, they aren't.	
+我们的箱子是棕色的。	Our cases are brown.	
+在这儿呢。	Here they are.	
+你们是来旅游的吗？	Are you tourists?	
+是的，我们是来旅游的。	Yes, we are.	
+你们的朋友也是来旅游的吗？	Are your friends tourists too?	
+是的，他们也是。	Yes, they are.	
+好了。	That's fine.	
+非常感谢。	Thank you very much.	
+迈克尔.贝克和杰里米.肖特是做什么工作的？	What are Michael Baker and Jeremy Short's jobs?	
+来见见我们的雇员，理查兹先生。	Come and meet our employees, Mr.Richards.	
+谢谢，杰在逊先生。	Thank you, Mr. Jackson.	
+这位是尼克拉.格雷，	This is Nicola Grey,	
+这位是克莱尔.泰勒。	and this is Claire Taylor.	
+你们好！	How do you do?	
+那些姑娘很勤快。	Those women are very hard-working.	
+她们是做什么工作的？	What are their jobs?	
+她们是电脑录入员。	They're keyboard operators.	
+这位是迈克尔.贝克，	This is Michael Baker,	
+这位是杰里米.肖特。	and this is Jeremy Short.	
+你们好！	How do you do?	
+他们不很忙吧！	They aren't very busy!	
+他们是做什么工作的？	What are their jobs?	
+他们是推销员，	They're sales reps.	
+他们非常懒。	They're very lazy.	
+这个年轻人是谁？	Who is this young man?	
+他是吉姆，	This is Jim.	
+是我们办公室的勤杂人员。	He's our office assistant.	
+为什么孩子们向母亲致谢？	Why do the children thank their mother?	
+怎么啦，孩子们？	What's the matter, children?	
+我们累了……	We're tired ...	
+……口也渴，妈妈。	... and thirsty, Mum.	
+坐在这儿吧。	Sit down here.	
+你们现在好些了吗？	Are you all right now?	
+不， 还没有。	No, we aren't.	
+瞧！	Look!	
+有个卖冰淇淋的。	There's an ice cream man.	
+请拿两份冰淇淋。	Two ice creams please.	
+拿着，孩子们。	Here you are, children.	
+谢谢，妈妈。	Thanks, Mum.	
+这些冰淇淋真好吃。	These ice creams are nice.	
+你们现在好了吗？	Are you all right now?	
+是的，现在好了，谢谢您！	Yes, we are, thank you!	
+这位男士要哪本书？	Which book does the man want?	
+请拿本书给我，简。	Give me a book please, Jane.	
+哪一本？	Which book?	
+是这本吗？	This one?	
+不，不是那本。是那本红皮的。	No, not that one. The red one.	
+这本吗？	This one?	
+是的，请给我。	Yes, please.	
+给你。	Here you are.	
+谢谢。	Thank you.	
+这位男士要哪些杯子？	Which glasses does the man want?	
+请拿给我几只玻璃杯，简。	Give me some glasses please, Jane.	
+哪几只？	Which glasses?	
+这几只吗？	These glasses?	
+不，不是那几只。	No, not those.	
+是架子上的那几只。	The ones on the shelf.	
+这几只？	These?	
+是的，请拿给我。	Yes, please.	
+给你。	Here you are.	
+谢谢。	Thanks.	
+电灶是什么颜色的？	What colour is the electric cooker?	
+史密斯夫人的厨房很小。	Mrs. Smith's kitchen is small.	
+厨房里有个电冰箱。	There is a refrigerator in the kitchen.	
+冰箱的颜色是白的。	The refrigerator is white.	
+它位于房间右侧。	It is on the right.	
+厨房里有个电灶。	There is an electric cooker in the kitchen.	
+电灶的颜色是蓝的。	The cooker is blue.	
+它位于房间左侧。	It is on the left.	
+房间的中央有张桌子。	There is a table in the middle of the room.	
+桌子上有个瓶子。	There is a bottle on the table.	
+瓶子是空的。	The bottle is empty.	
+桌子上还有一只杯子。	There is a cup on the table, too.	
+杯子很干净。	The cup is clean.	
+艾米需要如何来清扫地面？	How must Amy clean the floor?	
+进来，艾米。	Come in, Amy.	
+请把门关上。	Shut the door, please.	
+这卧室太不整洁了。	This bedroom's very untidy.	
+我应该做些什么呢，琼斯夫人？	What must I do, Mrs. Jones?	
+打开窗子，给房间通通风。	Open the window and air the room.	
+然后把这些衣服放进衣橱里去。	Then put these clothes in the wardrobe.	
+再把床整理一下。	Then make the bed.	
+掸掉梳妆台上的灰尘。	Dust the dressing table.	
+然后扫扫地。	Then sweep the floor.	
+猫正在爬树吗？	Is the cat climbing the tree?	
+杰克，萨莉在哪儿？	Where's Sally, Jack?	
+她在花园里，琼。	She's in the garden, Jean.	
+她在干什么？	What's she doing?	
+她正在树荫下坐着。	She's sitting under the tree.	
+蒂姆也在花园里吗？	Is Tim in the garden, too?	
+是的，他也在花园里。	Yes, he is.	
+他正在爬树。	He's climbing the tree.	
+你说什么？	I beg your pardon?	
+谁在爬树？	Who's climbing the tree?	
+蒂姆在爬树。	Tim is.	
+那么狗呢？	What about the dog?	
+狗也在花园里。	The dog's in the garden, too.	
+它正在草地上跑，	It's running across the grass.	
+在追一只猫。	It's running after a cat.	
+晴天	A fine day	
+琼斯一家人在哪里？	Where is the Jones family?	
+今天天气好。	It is a fine day today.	
+天空中飘着几朵云，	There are some clouds in the sky,	
+但阳光灿烂。	but the sun is shining.	
+琼斯先生同他的家人在一起。	Mr. Jones is with his family.	
+他们正在过桥。	They are walking over the bridge.	
+河上有几艘船。	There are some boats on the river.	
+琼斯先生和他的妻子正在看这些船。	Mr. Jones and his wife are looking at them.	
+莎莉正在观看一艘大船。	Sally is looking at a big ship.	
+那船正从桥下驶过。	The ship is going under the bridge.	
+蒂姆正望着一架飞机。	Tim is looking at an aeroplane.	
+飞机正从河上飞过。	The aeroplane is flying over the river.	
+我们的村庄	Our village	
+孩子们是正从公园里出来还正在往里走？	Are the children coming out of the park or going into it?	
+这是我们村庄的一张照片。	This is a photograph of our village.	
+我们的村庄坐落在一个山谷之中。	Our village is in a valley.	
+它们于两座小山之间。	It is between two hills.	
+它靠近一条小河。	The village is on a river.	
+这是我们村庄的另一张照片。	Here is another photograph of the village.	
+我和妻子沿河岸走着。	My wife and I are walking along the banks of the river.	
+我们在河的左侧。	We are on the left.	
+河里面有个男孩。	There is a boy in the water.	
+他正横渡小河。	He is swimming across the river.	
+这是另一张照片。	Here is another photograph.	
+这是学校大楼。	This is the school building.	
+它位于公园的旁边。	It is beside a park.	
+公园在右面。	The park is on the right.	
+一些孩子正从楼里出来。	Some children are coming out of the building.	
+他们中有几个正走进公园。	Some of them are going into the park.	
+做书架	Making a bookcase	
+听录音，然后回答问题。	Listen to the tape then answer this question.	
+苏珊最喜欢哪种颜色？	What is Susan's favourite colour?	
+你干得真辛苦，乔治。	You're working hard, George.	
+你在干什么呢？	What are you doing?	
+我正在做书架。	I'm making a bookcase.	
+请把那把锤子拿给我。丹。	Give me that hammer please, Dan.	
+哪一把？	Which hammer?	
+是这把吗？	This one?	
+不，不是那把。	No, not that one.	
+是那把大的。	The big one.	
+给你。	Here you are.	
+谢谢。丹。	Thanks, Dan.	
+你现在打算干什么，乔治？	What are you going to do now,George?	
+我打算把它漆一下。	I'm going to paint it.	
+你打算把它漆成什么颜色？	What colour are you going to paint it?	
+我想漆成粉红色。	I'm going to paint it pink.	
+粉红色！	Pink!	
+这个书架不是为我做的，	This bookcase isn't for me.	
+是为我的女儿苏珊做的。	It's for my daughter, Susan.	
+粉红色是她最喜欢的颜色。	Pink's her favourite colour.	
+别摔了！	Don't drop it!	
+萨姆把花瓶放在什么地方？	Where does Sam put the vase in the end?	
+你打算如何处理那花瓶？	What are you going to do with that vase, Penny?	
+我打算把它放在这张桌子上，萨姆。	I'm going to put it on this table, Sam.	
+不要放在那儿，	Don't do that.	
+把它给我。	Give it to me.	
+你打算怎么办？	What are you going to do with it?	
+我准备把它入在这儿，	I'm going to put it here,	
+放在窗前。	in front of the window.	
+小心点！	Be careful!	
+别摔了！	Don't drop it!	
+别放在那儿，萨姆。	Don't put it there, Sam.	
+放在这儿，这个架子上。	Put it here, on this shelf.	
+就放在这了！	There we are!	
+这只漂亮的花瓶。	It's a lovely vase.	
+这些花也很漂亮啊。	Those flowers are lovely, too.	
+彭妮的提包	Penny's bag	
+那听烟丝是给谁买的？	Who is the tin of tobacco for?	
+那个提包重吗，彭妮？	Is that bag heavy, Penny?	
+不太重。	Not very.	
+放在这儿。	Here!	
+把它放在这把椅子上。	Put it on this chair.	
+里面是什么东西？	What's in it?	
+一块乳酪、	A piece of cheese.	
+一块面包、	A loaf of bread.	
+一块肥皂、	A bar of soap.	
+一块巧克力、	A bar of Chocolate.	
+一瓶牛奶、	A bottle of milk.	
+一磅糖、	A pound of sugar.	
+半磅咖啡、	Half a pound of coffee.	
+1/4 磅茶叶	A quarter of a pound of tea.	
+和一听烟丝。	And a tin of tobacco.	
+那听烟丝是给我的吗？	Is that tin of tobacco for me?	
+噢，当然不会给我的！	Well, it's certainly not for me!	
+快点！	Hurry up!	
+你怎么知道萨姆不常沏茶？	How do you know Sam doesn't make the tea very often?	
+你会沏茶吗，萨姆？	Can you make the tea, Sam?	
+会的，我当然会，彭妮。	Yes, of course I can, Penny.	
+这水壶里有水吗？	Is there any water in this kettle?	
+有水。	Yes, there is.	
+茶叶在哪儿？	Where's the tea?	
+就在那儿，茶壶后面。	It's over there, behind the teapot.	
+你看见了吗？	Can you see it?	
+茶壶我看见了，	I can see the teapot,	
+但茶叶没看到。	but I can't see the tea.	
+那不是么！	There it is!	
+就在你眼前。	It's in front of you!	
+噢，是啊，我现在看到了。	Ah yes, I can see it now.	
+茶杯在哪儿呢？	Where are the cups?	
+碗橱里有几只。	There are some in the cupboard.	
+你找得到吗？	Can you find them?	
+找得到。就在这儿呢。	Yes. Here they are.	
+快，萨姆。	Hurry up, Sam!	
+水开了！	The kettle's boiling!	
+老板的信	The boss's letter	
+帕梅拉为什么无法打信？	Why can't Pamela type the letter?	
+请你来一下好吗？鲍勃？	Can you come here a minute please, Bob?	
+什么事，先生？	Yes, sir?	
+帕梅拉在哪儿？	Where's Pamela?	
+她在隔壁，	She's next door.	
+在她的办公室里，先生。	She's in her office, sir.	
+她能为我打一下这封信吗？	Can she type this letter for me?	
+请问她。	Ask her please.	
+好的，先生。	Yes, sir.	
+请你把这封信给老板打一下可以吗，帕梅拉？	Can you type this letter for the boss please, Pamela?	
+可以，当然可以。	Yes, of course I can.	
+给你这信。	Here you are.	
+谢谢你，鲍勃。	Thank you, Bob.	
+鲍勃！	Bob!	
+怎么了？怎么回事？	Yes? What's the metter?	
+我打不了这封信。	I can't type this letter.	
+我看不懂这封信，	I can't read it!	
+老板的书写太糟糕了！	The boss's handwriting is terrible!	
+老板的书写太糟糕了！	The boss's handwriting is terrible!	
+一杯咖啡	A cup of coffee	
+安想要什么样的咖啡？	How does Ann like her coffee?	
+你喜欢咖啡吗，安？	Do you like coffee, Ann?	
+是的，我喜欢。	Yes, I do.	
+你想要一杯吗？	Do you want a cup?	
+好的，请来一杯，克里斯廷。	Yes, please, Christine.	
+你要放些糖吗？	Do you want any sugar?	
+好的，请放一些。	Yes, please.	
+要放些牛奶吗？	Do you want any milk?	
+不了，谢谢。	No, thank you.	
+我不喜欢咖啡中放牛奶，	I don't like milk in my coffee.	
+我喜欢清咖啡。	I like black coffee.	
+你喜欢饼干吗？	Do you like biscuits?	
+是的，我喜欢。	Yes. I do.	
+你想要一块吗？	Do you want one?	
+好的，请来一块。	Yes, please.	
+在肉店	At the butcher's	
+伯德先生喜欢什么？	What does Mr. Bird like?	
+您今天要买点肉吗，伯德夫人？	Do you want any meat today. Mrs. Bird?	
+是的，我买一点。	Yes, please.	
+您要牛肉还是要羔羊肉？	Do you want beef or lamb?	
+请给我牛肉。	Beef, please.	
+这羔羊肉很好。	This lamb's very good.	
+我喜欢羔羊肉，可我丈夫不喜欢。	I like lamb, but my husband doesn't.	
+来点牛排吗？	What about some steak?	
+这块很好。	This is a nice piece.	
+就请给我那块吧。	Give me that piece, please.	
+再来一磅绞肉。	And a pound of mince, too.	
+您要买只鸡吗，伯德夫人？	Do you want a chicken, Mrs. Bird?	
+这些鸡很好。	They 're very nice.	
+不要了，谢谢。	No, thank you.	
+我丈夫喜欢牛排，但他不喜欢鸡。	My husband likes steak, but he doesn't like chicken.	
+说老实话，伯德夫人， 我也不喜欢鸡。	To tell you the truth, Mrs. Bird, I don't like chicken either!	
+宜人的气候	A pleasant climate	
+希腊下过雪吗？	Does it ever snow In Greece?	
+你是哪国人？	Where do you come from?	
+我是希腊人。	I come from Greece.	
+你们的国家的气候是怎么样？	What's the climate like in your country?	
+气候非常宜人。	It's very pleasant.	
+春季的天气怎么样？	What's the weather like in spring?	
+3月里常常刮风。	It's often windy in March.	
+4月和5月的天气总暖洋洋的，	It's always warm in April and May,	
+但有时下雨。	but it rains sometimes.	
+夏季的天气如何呢？	What's it like in summer?	
+6月、7月和8月的天气总是炎热的	It's always hot in June, July and August.	
+每天都出太阳。	The sun shines every day.	
+秋季的天气是冷还是暖呢？	Is it cold or warm in autumn?	
+9月和10月总是很暖和，	It's always warm in September and October.	
+11月常常就冷了，而且有时下雨。	It's often cold in November and it rains sometimes.	
+冬季的天气很冷吗？	Is it very cold in winter?	
+12月、1月和2月常常很冷，	It's often cold  in December, January  and February.	
+有时还下雪。	It snows sometimes.	
+有趣的气候	An interesting climate	
+在英国最受欢迎的话题是什么？	What is the favourite subject of conversation in England?	
+你是哪国人？	Where do you come from?	
+我是英国人。	I come from England.	
+你们国家的气候怎么样？	What's the climate like in your country?	
+气候温和，但也不总是宜人的。	It's mild,  but it's not always pleasant.	
+北部的天气常常寒冷，东部则常常利风。	The weather is  often cold in the North and windy in the East.	
+西部常下雨，南部有时则很暖和。	It's often wet in the West and sometimes warm in the South.	
+你最喜欢哪些季节？	Which seasons do you like best?	
+我最喜欢春季和夏季。	I like spring and summer.	
+因为此时白天长而夜晚短，	The days are long and the nights are short.	
+太阳升得早而落得迟。	The sun rises early and sets late.	
+不喜欢秋季和冬季，	I don't like autumn and winter.	
+以为白天短黑夜长，	The days are short and the nights are long.	
+太阳升起晚而落得早。	The sun rises late and sets early.	
+虽然我们国家的气候并不很好，但又确实很有意思。	Our climate is not very good, but it's certainly interesting.	
+天气是我们最喜欢谈论的话题。	It's our favourite subject of conversation.	
+索耶一家人	The Sawyer family	
+孩子们什么时候做功课？	When do the children do their homework?	
+索耶一家住在国王街87号。	The Sawyers live at 87 King Street.	
+早上，索耶先生去上班，孩子们去上学。	In the morning, Mr. Sawyer goes to work and the children go to school.	
+父亲每天送孩子们去上学。	Their father takes them to school every day.	
+索耶夫人每天呆在家里。	Mrs. Sawyer stays at home every day.	
+她料理家务。	She does the housework.	
+她总是在正午吃午饭。	She always eats her lunch at noon.	
+下午，她总是会见她的朋友。	In the afternoon, she usually sees her friends.	
+她们经常在一起喝茶。	They often drink tea together.	
+傍晚，孩子们放学回家。	In the evening, the children come home from school.	
+他们到家很早。	They arrive home early.	
+索耶先生下班回家。	Mr. Sawyer comes home from work.	
+他到家很晚。	He arrives home late.	
+晚上，孩子们总是做作业，	At night, the children always do their homework.	
+然后去睡觉。	Then they go to bed.	
+索耶先生总是读报纸，	Mr. Sawyer usually reads his newspaper,	
+但有时和他的妻子一起看电视。	but sometimes he and his wife watch television.	
+很不平常的一天	An unusual day	
+索耶先生今晚正在做什么？	What is Mr. Sawyer doing tonight?	
+现在是8点钟。	It is eight o'clock.	
+孩子们每天都乘小汽车去上学，	The children go to school by car every day,	
+而今天，他们正步行上学。	but today, they are going to school on foot.	
+现在是10点钟。	It is ten o'clock.	
+上午，索耶夫人通常是呆在家里的，	Mrs. Sawyer usually stays at home in the morning,	
+但今天上午，她正去商店买东西。	but this morning, she is going to the shops.	
+现在是4点钟，	It is four o'clock.	
+下午，索耶夫人通常是在客厅里喝茶，	In the afternoon, Mrs. Sawyer usually drinks tea in the living room.	
+但今天下午，她正在花园里喝茶。	But this afternoon, she is drinking tea in the garden.	
+现在是6点钟。	It is six o'clock.	
+晚上，孩子们通常是做作业，	In the evening, the children usually do their homework,	
+而今天晚上，他们没做作业。	but this evening, they are not doing their homework.	
+此刻，他们正在花园里玩。	At the moment, they are playing in the garden.	
+现在是9点钟。	It is nine o'clock.	
+索耶先生通常是在晚上看报，	Mr. Sawyer usually reads his newspaper at night.	
+但今天晚上他没看报。	But he's not reading his newspaper tonight.	
+此刻，他正在看一本有趣的书。	At the moment, he's reading an interesting book.	
+就这些吗？	Is that all?	
+这位女士有没有买粉笔？	Does the lady buy any chalk?	
+请给我拿几个信封。	I want some envelopes,please.	
+您要大号的还是小号的？	Do you want the large size or the small size?	
+请拿大号的。	The large size, please.	
+您有信纸吗？	Do you have any writing paper?	
+有。	Yes, we do.	
+我没有小本的信纸，	I don't have any small pads.	
+只有大本的。	I only have large ones.	
+您要一本吗？	Do you want a pad?	
+好，请拿一本。	Yes, please.	
+我还要些胶水。	And I want some glue.	
+一瓶胶水。	A bottle of glue.	
+我还要一大盒粉笔。	And I want a large box of chalk, too.	
+我只有小盒的。	I only have small boxes.	
+您要一盒吗？	Do you want one?	
+不了，谢谢。	No, thank you.	
+就要这些吗？	Is that all?	
+就这些，谢谢。	That's all, thank you.	
+您还要什么吗？	What else do you want?	
+我要找的零钱。	I want my change.	
+重感冒	A bad cold	
+吉米有什么好消息？	What is good news for Jimmy?	
+吉米在哪儿？	Where's Jimmy?	
+他躺在床上。	He's in bed.	
+他怎么啦？	What's the matter with him?	
+他觉得不舒服。	He feels ill.	
+他看上去是病了。	He looks ill.	
+我们得去请医生。	We must call the doctor.	
+是的，一定得请。	Yes, we must.	
+你还得医生的电话号码吗？	Can you remember the doctor's telephone number?	
+记得。	Yes.	
+是09754。	It's 09754.	
+把嘴张开，吉米。	Open your mouth, Jimmy.	
+让我们看看你的舌头。	Show me your tongue.	
+说“啊——”	Say, 'Ah'.	
+他得了什么病，医生？	What's the matter with him, doctor?	
+他得了重感冒，威廉斯先生，因此他必须卧床一周。	He has a bad cold, Mr. Williams, so he must stay in bed for a week.	
+对吉米来说，这可是个好消息。	That's good news for Jimmy.	
+好消息？为什么？	Good news? Why?	
+因为他不喜欢上学。	Because he doesn't like school!	
+谢谢你，医生。	Thank you, doctor.	
+今天还有谁在床上？为什么？	Who else is in bed today? Why?	
+吉米今天怎么样？	How's Jimmy today?	
+更好。	Better.	
+谢谢你，医生。	Thank you, doctor.	
+我能见见他吗，威廉斯夫人？	Can I see him please, Mrs. Williams?	
+当然，医生。	Certainly, doctor.	
+上楼来。	Come upstairs.	
+你看起来很好，吉米。	You look very well, Jimmy.	
+你现在好多了，但你还不能起床。	You are better now, but you mustn't get up yet.	
+你必须再卧床两天。	You must stay in bed for another two days.	
+这个男孩还不能上学，威廉姆斯太太。	The boy mustn't go to school yet, Mrs. Williams.	
+他不能吃油腻的食物。	And he mustn't eat rich food.	
+他有体温吗，医生？	Does he have a temperature, doctor?	
+不，他没有。	No, he doesn't.	
+他必须卧床吗？	Must he stay in bed?	
+是的。他必须再卧床两天。	Yes. He must remain in bed for another two days.	
+他每天可以起床大约两个小时，但你必须保持房间温暖。	He can get up for about two hours each day, but you must keep the room warm.	
+威廉斯先生今晚在哪里？	Where's Mr. Williams this evening?	
+他在床上，医生。	He's in bed, doctor.	
+你能看看他吗？	Can you see him please?	
+他也得了重感冒！	He has a bad cold, too!	
+不是婴儿	Not a baby	
+吉尔拿前门的钥匙吗？	Does Jill take the key to the front door?	
+你今晚打算做什么，吉尔？	What are you going to do this evening, Jill?	
+我要去见一些朋友，爸爸。	I'm going to meet some friends, Dad.	
+你不能回家晚。	You mustn't come home late.	
+你必须在十点半到家。	You must be home at half past ten.	
+我不能这么早回家，爸爸！	I can't get home so early, Dad!	
+能给我前门的钥匙吗？	Can I have the key to the front door, please?	
+不，你不能。	No, you can't.	
+吉尔十八岁了，汤姆。	Jill's eighteen years old, Tom.	
+她不是婴儿。	She's not a baby.	
+把钥匙给她。	Give her the key.	
+她总是早点回家。	She always comes home early.	
+哦，好吧！	Oh, all right!	
+你在这里。	Here you are.	
+但你不能在十一点半后回家。	But you mustn't come home after a quarter past eleven.	
+你听到了吗？	Do you hear?	
+是的，爸爸。	Yes, Dad.	
+谢谢，妈妈。	Thanks, Mum.	
+没关系的。	That's all right.	
+再见。	Goodbye.	
+好好享受吧！	Enjoy yourself!	
+我们总是很享受，妈妈。	We always enjoy ourselves, Mum.	
+再见。	Bye-bye.	
+周末	The weekend	
+约翰逊一家周末打算做什么？	What are the Johnsons going to do at the weekend?	
+你好。你在肉店吗？	Hello. Were you at the butcher's?	
+是的，我是。	Yes, I was.	
+你也在肉店吗？	Were you at the butcher's, too?	
+不，我没有。	No, I wasn't.	
+我在蔬菜水果店。	I was at the greengrocer's.	
+吉米今天怎么样？	How's Jimmy today?	
+他很好，谢谢。	He's very well, thank you.	
+他上周没有上学吗？	Was he absent from school last week?	
+是的，他是。	Yes, he was.	
+他星期一、星期二、星期三和星期四缺席。	He was absent on Monday, Tuesday, Wednesday and Thursday.	
+你们都保持得怎么样？	How are you all keeping?	
+很好，谢谢。	Very well, thank you.	
+我们要在乡下呆三天！	We're going to spend three days in the country!	
+我们打算在我妈妈家度周末。	We're going to stay at my mother's for the weekend.	
+星期五，星期六和星期天在乡下！	Friday, Saturday and Sunday in the country!	
+你真幸运！	Aren't you lucky!	
+赛车比赛	The car race	
+哪辆车是1995年的赢家？	Which car was the winner in 1995?	
+我们镇附近每年都有一场汽车比赛。	There is a car race near our town every year.	
+在1995年，有一个非常大的种族。	In 1995, there was a very big race.	
+那里有数百人。	There were hundreds of people there.	
+我妻子和我在赛跑。	My wife and I were at the race.	
+我们的朋友朱莉和杰克也在那里。	Our friends Julie and Jack were there, too.	
+你可以在人群中看到我们。	You can see us in the crowd.	
+我们站在左边。	We are standing on the left.	
+比赛中有二十辆车。	There were twenty cars in the race.	
+有英国汽车、法国汽车、德国汽车、意大利汽车、美国汽车和日本汽车。	There were English cars, French cars, German cars, Italian cars, American cars and Japanese cars.	
+这是一个令人兴奋的结束。	It was an exciting finish.	
+获胜者是比利·斯图尔特。	The winner was Billy Stewart.	
+他在十五号车里。	He was in car number fifteen.	
+其他五辆车就在他身后。	Five other cars were just behind him.	
+在回家的路上，我妻子对我说：“别开得这么快！	On the way home, my wife said to me, 'Don't drive so quickly!	
+你不是比利·斯图尔特！	You're not Billy Stewart!'	
+他太可怕了！	He's awful!	
+宝琳是怎么在九点接电话的？	How did Pauline answer the telephone at nine o'clock?	
+罗恩·马斯顿是什么样的，波琳？	What's Ron Marston like, Pauline?	
+他太可怕了！	He's awful!	
+他昨天给我打了四次电话，前天打了三次电话。	He telephoned me four times yesterday and three times the day before yesterday.	
+他昨天上午和昨天下午给办公室打电话。	He telephoned the office yesterday morning and yesterday afternoon.	
+我老板接了电话。	My boss answered the telephone.	
+你老板对他说了什么？	What did your boss say to him?	
+他说，“波林在打字。	He said, 'Pauline is typing letters.	
+她现在不能和你说话了！	She can't speak to you now!'	
+然后我昨天晚上六点到家。	Then I arrived home at six o'clock yesterday evening.	
+他又打电话来了。	He telephoned again.	
+但我没接电话！	But I didn't answer the phone!	
+他昨晚又打电话了吗？	Did he telephone again last night?	
+是的，他做到了。	Yes, he did.	
+他九点钟打电话来。	He telephoned at nine o'clock.	
+你对他说了什么？	What did you say to him?	
+我说，这是波琳的母亲。	I said, 'This is Pauline's mother.	
+请不要再给我女儿打电话了！	Please don't telephone my daughter again!'	
+他又打电话了吗？	Did he telephone again?	
+不，他没有！	No, he didn't!	
+去国王街的路	The way to King Street	
+为什么那个人需要一本短语手册？	Why did the man need a phrasebook?	
+上周米尔斯太太去了伦敦。	Last week Mrs. Mills went to London.	
+她不太了解伦敦，她迷路了。	She does not know London very well, and she lost her way.	
+突然，她看到一个男人在公共汽车站附近。	Suddenly, she saw a man near a bus stop.	
+“我可以问他路，”她自言自语。	I can ask him the way, she said to herself.	
+“请原谅我，”她说。	Excuse me, she said.	
+你能告诉我去金街的路吗？	Can you tell me the way to King Street, please?	
+那个人愉快地笑了。	The man smiled pleasantly.	
+他不懂英语！	He did not understand English!	
+他说德语。	He spoke German.	
+他是个游客。	He was a tourist.	
+然后他把手伸进口袋，拿出一本短语簿。	Then he put his hand into his pocket, and took out a phrasebook.	
+他打开书，找到了一个短语。	He opened the book and found a phrase.	
+他慢慢地读这个短语。	He read the phrase slowly.	
+“对不起，”他说。	I am sorry, he said.	
+我不会说英语。	I do not speak English.	
+不舒服的鞋子	Uncomfortable shoes	
+时髦的鞋子怎么了？	What's wrong with the fashionable shoes?	
+你有这样的鞋吗？	Do you have any shoes like these?	
+什么尺寸？	What size?	
+五号。	Size five.	
+什么颜色？	What colour?	
+黑色。	Black.	
+对不起。	I'm sorry.	
+我们没有。	We don't have any.	
+但我姐姐上个月买了这双。	But my sister bought this pair last month.	
+她在这里买的吗？	Did she buy them here?	
+不，她在美国买的。	No, she bought them in the U. S.	
+我们一个月前有一些像这样的鞋，但现在没有了。	We had some shoes like those a month ago, but we don't have any now.	
+你能给我买一双吗？	Can you get a pair for me, please?	
+恐怕我做不到。	I'm afraid that I can't.	
+他们去年和前一年都很流行。	They were in fashion last year and the year before last.	
+但他们今年不流行。	But they're not in fashion this year.	
+这些鞋现在很流行。	These shoes are in fashion now.	
+他们看起来很不舒服。	They look very uncomfortable.	
+他们很不舒服。	They are very uncomfortable.	
+但女人总是穿不舒服的鞋！	But women always wear uncomfortable shoes!	
+牙痛得厉害	Terrible toothache	
+你觉得现在是什么时候？	What time of day is it, do you think? How do you know?	
+你怎么知道的？	Good morning, Mr. Croft.	
+早上好，克罗夫特先生。	Good morning, nurse.	
+早上好，护士。	I want to see the dentist, please.	
+我想去看牙医。	Do you have an appointment?	
+你有预约吗？	No, I don't.	
+不，我没有。	Is it urgent?	
+有急事吗？	Yes, it is.	
+是的，是的。很紧急。	It's very urgent.	
+我觉得很糟糕。	I feel awful.	
+我牙疼得厉害。	I have a terrible toothache.	
+你能在4月24日星期一上午10点来吗？	Can you come at 10 a.m. on Monday, April 24th?	
+护士，我现在必须去看牙医。	I must see the dentist now, nurse.	
+牙医目前很忙。	The dentist is very busy at the moment.	
+你能下午2点来吗。？	Can you come at 2 p.m. ?	
+太晚了。	That's very late.	
+牙医现在能看我吗？	Can the dentist see me now?	
+恐怕他不能，克罗夫特先生。	I'm afraid that he can't, Mr. Croft.	
+你不能等到今天下午吗？	Can't you wait till this afternoon?	
+我可以等，但我的牙痛不能！	I can wait, but my toothache can't!	
+卡罗尔的购物清单	Carol's shopping list	
+卡罗尔不打算买什么？	What is Carol not going to buy?	
+你在干什么，卡罗尔？	What are you doing, Carol?	
+我在列购物清单，汤姆。	I'm making a shopping list, Tom.	
+我们需要什么？	What do we need?	
+这周我们需要很多东西。	We need a lot of things this week.	
+我必须去杂货店。	I must go to the grocer's.	
+我们没有多少茶或咖啡，也没有糖或果酱。	We haven't got much tea or coffee, and we haven't got any sugar or jam.	
+蔬菜呢？	What about vegetables?	
+我必须去格林罗斯家。	I must go to the greengroce's.	
+我们没有多少西红柿，但我们有很多土豆。	We haven't got many tomatoes, but we've got a lot of potatoes.	
+我也得去肉店。	I must go to the butcher's, too.	
+我们需要一些肉。	We need some meat.	
+我们根本没有肉。	We haven't got any meat at all.	
+我们有啤酒和葡萄酒吗？	Have we got any beer and wine?	
+不，我们没有。	No, we haven't.	
+我不会得到任何！	And I'm not going to get any!	
+我希望你有钱。	I hope that you've got some money.	
+我没有多少。	I haven't got much.	
+嗯，我也没有多少！	Well, I haven't got much either!	
+烤牛肉和土豆	Roast beef and potatoes	
+为什么卡罗尔失望了？	Why is Carol disappointed?	
+嗨，卡罗尔！汤姆在哪里？	Hi, Carol! Where's Tom?	
+他在楼上。	He's upstairs.	
+他正在洗澡。	He's having a bath.	
+汤姆！	Tom!	
+是吗？	Yes?	
+山姆在这里。	Sam's here.	
+我快准备好了。	I'm nearly ready.	
+你好，山姆。	Hello, Sam.	
+抽根烟。	Have a cigarette.	
+不，谢谢汤姆。	No, thanks, Tom.	
+那就喝杯威士忌吧。	Have a glass of whisky then.	
+好的。	OK.	
+谢谢。	Thanks.	
+丁纳准备好了吗，卡罗尔？	Is dinnner ready, Carol?	
+快准备好了。	It's nearly ready.	
+我们可以在七点钟吃晚饭。	We can have dinner at seven o'clock.	
+山姆和我今天一起吃午饭。	Sam and I had lunch together today.	
+我们去了一家餐馆。	We went to a restaurant.	
+你有什么？	What did you have?	
+我们吃了烤牛肉和土豆。	We had roast beef and potatoes.	
+哦！	Oh!	
+怎么了，卡罗尔？	What's the matter, Carol?	
+好吧，你今晚又要吃烤牛肉和土豆了！	Well, you're going to have roast beef and potatoes again tonight!	
+去度假	Going on holiday	
+山姆今年去哪里度假？	Where did Sam go for his holiday this year?	
+你好，山姆。	Hello, Sam.	
+快进来。	Come in.	
+嗨，山姆。	Hi, Sam.	
+我们在吃午饭。	We're having lunch.	
+你想和我们一起吃午饭吗？	Do you want to have lunch with us?	
+不，谢谢你，汤姆。	No, thank you, Tom.	
+我已经吃过午饭了。	I've already had lunch.	
+我十二点半吃午饭。	I had lunch at half past twelve.	
+那就喝杯咖啡吧。	Have a cup of coffee then.	
+我刚喝了一杯，谢谢。	I've just had a cup, thank you.	
+午饭后我吃了一个。	I had one after my lunch.	
+我们去客厅吧，卡罗尔。	Let's go into the living room, Carol.	
+我们可以在那里喝咖啡。	We can have our coffee there.	
+抱歉，山姆。	Excuse the mess, Sam.	
+这个房间很乱。	This room's very untidy.	
+我们在收拾手提箱。	We're packing our suitcases.	
+我们明天就要走了。	We're going to leave tomorrow.	
+汤姆和我要去度假。	Tom and I are going to have a holiday.	
+你真幸运！	Aren't you lucky!	
+山姆，你什么时候放假？	When are you going to have a holiday, Sam?	
+我不知道。	I don't know.	
+今年我已经放假了。	I've already had my holiday this year.	
+你去哪里了？	Where did you go?	
+我呆在家里！	I stayed at home!	
+“春天的帕里斯‘。	Paris in the Spring.	
+肯在一年中的什么时候访问巴黎？	At what time of year did Ken visit Paris?	
+你好，肯。	Hello, Ken.	
+嗨，乔治。	Hi, George.	
+你刚去过电影院吗？	Have you just been to the cinema?	
+是的，我有。	Yes, I have.	
+怎么了？	What's on?	
+“春天的帕里斯‘。	Paris in the Spring.	
+哦，我已经看过了。	Oh, I've already seen it.	
+我去年在电视上看到的。	I saw it on television last year.	
+这是一部老电影，但很好。	It's an old film, but it's very good.	
+巴黎是一座美丽的城市。	Paris is a beautiful city.	
+我从没去过那里。	I've never been there.	
+你去过那里吗，肯？	Have you ever been there, Ken?	
+是的，我有。	Yes, I have.	
+我四月在那里。	I was there in April.	
+春天的巴黎，嗯？	Paris in the spring, eh?	
+这是春天，但天气很糟糕。	It was spring, but the weather was awful.	
+一直下雨。	It rained all the time.	
+就像伦敦一样！	Just like London!	
+一场车祸	A car crash	
+机械师能修理伍德先生的车吗？	Can the mechanics repair Mr. Wood's car?	
+我的车准备好了吗？	Is my car ready yet?	
+我不知道，先生。	I don't know, sir.	
+你的车号码是多少？	What's the number of your car?	
+是LFZ312克。	It's LFZ 312 G.	
+你什么时候给我们带来的？	When did you bring it to us?	
+我三天前带过来的。	I brought it here three days ago.	
+啊，是的，我现在记得了。	Ah yes, I remember now.	
+你的力学完成了吗？	Have your mechanics finished yet?	
+不，他们还在努力。	No, they're still working on it.	
+我们去车库看看吧。	Let's go into the garage and have a look at it.	
+那不是你的车吗？	Isn't that your car?	
+是我的车。	Well, it was my car.	
+你没撞车吗？	Didn't you have a crash?	
+没错。	That's right.	
+我把它开进了灯柱里。	I drove it into a lamp-post.	
+你的机械师能修理吗？	Can your mechanics repair it?	
+嗯，他们正在修理它，先生。	Well, they're trying to repair it, sir.	
+但说实话，你需要一辆新车！	But to tell you the truth, you need a new car!	
+待售	For sale	
+为什么奈杰尔不能决定？	Why couldn't Nigel decide?	
+下午好。	Good afternoon.	
+我相信这房子是出售的。	I believe that this house is for sale.	
+没错。	That's right.	
+我能看看吗？	May I have a look at it, please?	
+是的，当然。	Yes, of course.	
+快进来。	Come in.	
+你在这里住了多久了？	How long have you lived here?	
+我在这里住了二十年。	I've lived here for twenty years.	
+二十年了！	Twenty years!	
+那很长时间了。	That's a long time.	
+是的，我从1976年就来过这里。	Yes, I've been here since 1976.	
+那你为什么要卖它？	Then why do you want to sell it?	
+因为我刚退休。	Because I've just retired.	
+我想在乡下买一所小房子。	I want to buy a small house in the country.	
+这房子花多少钱？	How much does this house cost?	
+￡68,500	￡68, 500.	
+那是很多钱！	That's a lot of money!	
+它值每一分钱。	It's worth every penny of it.	
+嗯，我喜欢这房子，但我还不能决定。	Well, I like the house, but I can't decide yet.	
+我妻子必须先看看。	My wife must see it first.	
+女人总是有最后一句话。	Women always have the last word.	
+可怜的伊恩！	Poor Ian!	
+谁想卖掉房子？	Who wanted to sell the house?	
+伊恩卖了他的房子了吗？	Has Ian sold his house yet?	
+是的，他有。	Yes, he has.	
+他上周卖了。	He sold it last week.	
+他搬到他的新房子了吗？	Has he moved to his new house yet?	
+不，还没有。	No, not yet.	
+他还在这里。	He's still here.	
+他明天要搬家。	He's going to move tomorrow.	
+什么时候？明天早上？	When? Tomorrow morning?	
+不。明天早上？	No. Tomorrow afternoon.	
+我会想念他的。	I'll miss him.	
+他一直是个好邻居。	He has always been a good neighbour.	
+他是个很好的人。	He's a very nice person.	
+我们都会想念他的。	We'll all miss him.	
+新人什么时候搬进这所房子？	When will the new people move into this house?	
+我想后天他们会搬进来的。	I think that they'll move in the day after tomorrow.	
+你今天能见到伊恩吗，珍妮？	Will you see Ian today, Jenny?	
+是的，我会的。	Yes, I will.	
+请代我向他问好。	Please give him my regards.	
+可怜的伊恩！他不想离开这所房子。	Poor Ian! He didn't want to leave this house.	
+不，他不想离开，但他妻子离开了！	No, he didn't want to leave, but his wife did!	
+我们的新邻居	Our new neighbour	
+为什么奈杰尔是个幸运的人？	Why is Nigel a lucky man?	
+奈杰尔是我们的新邻居。	Nigel is our new next-door neighbour.	
+他是个飞行员。	He's a pilot.	
+他在r.a.f里。	He was in the R.A.F.	
+他下个月将飞往纽约。	He will fly to New York next month.	
+下个月他将飞往东京。	The month after next he'll fly to Tokyo.	
+目前，他在马德里。	At the moment, he's in Madrid.	
+他一周前飞到西班牙。	He flew to Spain a week ago.	
+下个星期他会回到伦敦。	He'll return to London the week after next.	
+他才41岁，	He's only forty-one years old,	
+他已经去过世界上几乎每个国家。	and he has already been to nearly every country in the world.	
+奈杰尔是个很幸运的人。	Nigel is a very lucky man.	
+但他妻子不是很幸运。	But his wife isn't very lucky.	
+她通常呆在家里！	She usually stays at home!	
+请给我票。	Tickets, please.	
+乔治和肯为什么错过火车？	Why did George and Ken miss the train?	
+请给我两张去伦敦的回程票。	Two return tickets to London, please.	
+下一班火车几点出发？	What time will the next train leave?	
+八点半。	At nineteen minutes past eight.	
+哪个平台？	Which platform?	
+二号站台。	Platform Two.	
+在桥上。	Over the bridge.	
+下一班火车几点出发？	What time will the next train leave?	
+八点十九分。	At eight nineteen.	
+我们有很多时间。	We've got plenty of time.	
+只有三分钟到八分钟。	It's only three minutes to eight.	
+我们去喝一杯吧。	Let's go and have a drink.	
+车站隔壁有一家酒吧。	There's a bar next door to the station.	
+我们最好现在回到车站，肯。	We had better go back to the station now, Ken.	
+请给我票。	Tickets, please.	
+我们想赶上819到伦敦。	We want to catch the eight nineteen to London.	
+你刚刚错过了！	You've just missed it!	
+什么！	What!	
+只有八15。	It's only eight fifteen.	
+对不起，先生。	I'm sorry, sir.	
+那个钟慢了十分钟。	That clock's ten minutes slow.	
+下一班火车什么时候？	When's the next train?	
+在五个小时内！	In five hours' time!	
+一个蓝色的小箱子	A small blue case	
+霍尔先生把箱子拿回来了吗？	Does Mr. Hall get his case back?	
+前几天我在去伦敦的火车上留下了一个手提箱。	I left a suitcase on the train to London the other day.	
+你能描述一下吗，先生？	Can you describe it, sir?	
+这是一个蓝色的小箱子，上面有拉链。	It's a small blue case and it's got a zip.	
+手柄上有一个标签，上面有我的名字和地址。	There's a label on the handle with my name and address on it.	
+这个案子是你的吗？	Is this case yours?	
+不，那不是我的。	No, that's not mine.	
+这个呢？	What about this one?	
+这个有标签。	This one's got a label.	
+让我看看。	Let me see it.	
+你的名字和地址是什么？	What's your name and address?	
+大卫·霍尔，83岁，桥街。	David Hall, 83, Bridge Street.	
+没错。	That's right.	
+d.，83号，桥街。	D. N. Hall, 83, Bridge Street.	
+请给我三英镑五十便士。	Three pounds fifty pence, please.	
+你在这里。	Here you are.	
+谢谢。	Thank you.	
+嘿！	Hey!	
+怎么了？	What's the matter?	
+这个案子不属于我！	This case doesn't belong to me!	
+你给了我错误的案子！	You've given me the wrong case!	
+噢！	Ow!	
+安迪必须去看医生吗？	Must Andy go to see the doctor?	
+噢！	Ow!	
+怎么了，安迪？	What's the matter, Andy?	
+我滑倒了，倒在楼下。	I slipped and fell downstairs.	
+你伤到自己了吗？	Have you hurt yourself?	
+是的，我有。	Yes, I have.	
+我想我的背受伤了。	I think that I've hurt my back.	
+试着站起来。	Try and stand up.	
+你能站起来吗？	Can you stand up?	
+在这里。	Here.	
+让我帮你。	Let me help you.	
+对不起，露西。	I'm sorry, Lucy.	
+恐怕我站不起来。	I'm afraid that I can't get up.	
+我想医生最好看看你。	I think that the doctor had better see you.	
+我会打电话给卡特医生。	I'll phone Dr. Carter.	
+医生说他马上就来。	The doctor says that he will come at once.	
+我相信你需要x光，安迪。	I'm sure that you need an X-ray, Andy.	
+吉米的卡片	A card from Jimmy	
+祖母似乎很高兴从吉米那里得到一张卡片吗？为什么/为什么不呢？	Does grandmother seem pleased to get a card from Jimmy? Why/Why not?	
+请把吉米的名片读给我听，佩妮。	Read Jimmy's card to me please, Penny.	
+我刚到苏格兰，住在青年旅社。	'I have just arrived in Scotland and I'm staying at a Youth Hostel.'	
+嗯？	Eh?	
+他说他刚到苏格兰。	He says he's just arrived in Scotland.	
+他说他住在青年旅社。	He says he's staying at a Youth Hostel.	
+你知道他是y.h.a的一员。	You know he's a member of the Y.H.A.	
+什么？	The what?	
+y.h.a，妈妈。	The Y.H.A., Mum.	
+青年旅社协会。	The Youth Hostels Association.	
+他还说什么？	What else does he say?	
+我很快就会写一封信。	'I'll write a letter soon.	
+我希望你们都好。	I hope you are all well.'	
+什么？站起来，佩妮。	What? Speak up, Penny.	
+恐怕我听不见你说话。	I'm afraid I can't hear you.	
+他说他很快就会写一封信。	He says he'll write a letter soon.	
+他希望我们都好。	He hopes we are all well.	
+“爱，吉米。	'Love, Jimmy.'	
+就这些吗？	Is that all?	
+他说得不多，是吗？	He doesn't say very much, does he?	
+他不能在卡片上写很多东西，妈妈。	He can't write very much on a card, Mum.	
+法国考试	The French test	
+考试持续了多长时间？	How long did the exam last?	
+考试怎么样，理查德？	How was the exam, Richard?	
+不算太糟。	Not too bad.	
+我想我通过了英语和数学。	I think I passed in English and Mathematics.	
+问题很容易。	The questions were very easy.	
+你呢，加里？	How about you, Gary?	
+英语和数学试卷对我来说不够容易。	The English and Maths papers weren't easy enough for me.	
+我希望我没有失败。	I hope I haven't failed.	
+我想我的法语论文失败了。	I think I failed the French paper.	
+我可以回答16个问题。	I could answer sixteen of the questions.	
+他们很容易。	They were very easy.	
+但我不能回答剩下的。	But I couldn't answer the rest.	
+他们对我来说太难了。	They were too difficult for me.	
+法语考试很糟糕，不是吗？	French tests are awful, aren't they?	
+我讨厌他们。	I hate them.	
+我肯定我的分数很低。	I'm sure I've got a low mark.	
+哦，振作起来！	Oh, cheer up!	
+也许我们没有做得太糟。	Perhaps we didn't do too badly.	
+我旁边的那个人把他的名字写在报纸的顶部。	The guy next to me wrote his name at the top of the paper.	
+是吗？	Yes?	
+然后他坐在那里看了三个小时！	Then he sat there and looked at it for three hours!	
+他一个字也没写！	He didn't write a word!	
+充满了错误	Full of mistakes	
+桑德拉的礼物是什么？	What was Sandra's present?	
+桑德拉在哪，鲍勃？	Where's Sandra, Bob?	
+我想要她。	I want her.	
+你想和她说话吗？	Do you want to speak to her?	
+是的，我知道。	Yes, I do.	
+我想让她来我办公室。	I want her to come to my office.	
+告诉她马上来。	Tell her to come at once.	
+你想见我吗？	Did you want to see me?	
+啊，是的，桑德拉。	Ah, yes, Sandra.	
+你怎么拼写“智能‘？	How do you spell 'intelligent'?	
+你能告诉我吗？	Can you tell me?	
+i-n-t-e-l-l-i-g-e-n-t。	I-N-T-E-L-L-I-G-E-N-T.	
+没错。	That's right.	
+你只打了一个‘l‘。	You've typed it with only one 'L'.	
+这封信充满了错误。	This letter's full of mistakes.	
+我要你再打一次。	I want you to type it again.	
+是的，我会这么做的。	Yes, I'll do that.	
+对此我很抱歉。	I'm sorry about that.	
+给你一个小礼物。	And here's a little present for you.	
+是什么？	What is it?	
+这是一本字典。	It's a dictionary.	
+我希望它能帮到你。	I hope it'll help you.	
+太小了。	It's too small.	
+这位女士想要什么样的衣服？	What kind of dress does the Lady want?	
+夫人，你喜欢这件衣服吗？	Do you like this dress, madam?	
+我非常喜欢这种颜色。	I like the colour very much.	
+这是一件可爱的衣服，但对我来说太小了。	It's a lovely dress, but it's too small for me.	
+这个呢？	What about this one?	
+这是一件可爱的连衣裙。	It's a lovely dress.	
+很聪明。	It's very smart.	
+短裙现在很流行。	Short skirts are in fashion now.	
+你想试试吗？	Would you like to try it?	
+好吧。	All right.	
+恐怕这件绿色的连衣裙对我来说也太小了。	I'm afraid this green dress is too small for me as well.	
+它比蓝色的小。	It's smaller than the blue one.	
+我也不喜欢这种颜色。	I don't like the colour either.	
+它根本不适合我。	It doesn't suit me at all.	
+我认为蓝色的裙子更漂亮。	I think the blue dress is prettier.	
+你能再给我看一件蓝色的裙子吗？	Could you show me another blue dress?	
+我想要一件那样的衣服，但一定是我的尺码。	I want a dress like that one, but it must be my size.	
+恐怕我没有更大的裙子。	I'm afraid I haven't got a larger dress.	
+这是商店里最大的衣服。	This is the largest dress in the shop.	
+一个好主意	A good idea	
+简的咖啡有什么？	What does Jane have with her coffee?	
+我要煮些咖啡吗，简？	Shall I make some coffee, Jane?	
+这是个好主意，夏洛特。	That's a good idea, Charlotte.	
+已经准备好了。	It's ready.	
+你想要牛奶吗？	Do you want any milk?	
+请给我一点。	Just a little, please.	
+吃点糖怎么样？	What about some sugar?	
+两茶匙？	Two teaspoonfuls?	
+不，比那少。	No, less than that.	
+请给我一茶半匙。	One and a half teaspoonfuls, please.	
+对我来说就够了。	That's enough for me.	
+那很好。	That was very nice.	
+你还想要点吗？	Would you like some more?	
+是的，拜托。	Yes, please.	
+我也想抽烟。	I'd like a cigarette, too.	
+我可以要一个吗？	May I have one?	
+当然。	Of course.	
+我想那个盒子里有几个。	I think there are a few in that box.	
+恐怕是空的。	I'm afraid it's empty.	
+真遗憾！	What a pity!	
+没关系。	It doesn't matter.	
+吃块饼干代替。	Have a biscuit instead.	
+多吃少烟！	Eat more and smoke less!	
+这是很好的建议！	That's very good advice!	
+最昂贵的型号	The most expensive model	
+弗里斯先生能分期付款买电视吗？它是如何工作的？	Can Mr. Frith buy the television on instalments? How does it work?	
+我非常喜欢这台电视。	I like this television very much.	
+它要多少钱？	How much does it cost?	
+这是店里最贵的型号。	It's the most expensive model in the shop.	
+它花了五百英镑。	It costs five hundred pounds.	
+对我们来说太贵了。	That's too expensive for us.	
+我们买不起那么多钱。	We can't afford all that money.	
+这个型号比那个便宜。	This model's less expensive than that one.	
+只有三百磅。	It's only three hundred pounds.	
+但是，当然，它不如昂贵的。	But, of course, it's not as good as the expensive one.	
+我不喜欢这个模型。	I don't like this model.	
+另一种型号更贵，但物有所值。	The other model's more expensive, but it's worth the money.	
+我们能分期付款买吗？	Can we buy it on instalments?	
+当然。	Of course.	
+你可以付30英镑的定金，	You can pay a deposit of thirty pounds,	
+然后一个月十四磅，三年。	and then fourteen pounds a month for three years.	
+你喜欢吗，亲爱的？	Do you like it, dear?	
+我当然喜欢，但我不喜欢这个价格。	I certainly do, but I don't like the price.	
+你总是想要最好的，但我们负担不起。	You always want the best, but we can't afford it.	
+有时你认为你是百万富翁！	Sometimes you think you're a millionaire!	
+百万富翁不买分期付款的东西！	Millionaires don't buy things on instalments!	
+小变化	Small change	
+谁有零钱？	Who has got some small change?	
+车费，请！	Fares, please!	
+特拉法加广场，谢谢。	Trafalgar Square, please.	
+对不起，先生。	I'm sorry, sir.	
+我不能换一张10英镑的钞票。	I can't change a ten-pound note.	
+你没有零钱吗？	Haven't you got any small change?	
+我没有零钱，	I've got no small change,	
+恐怕。	I am afraid.	
+我会问一些乘客。	I'll ask some of the passengers.	
+先生，您有零钱吗？	Have you any small change, sir?	
+对不起。	I'm sorry.	
+我没有。	I've got none.	
+我也没有。	I haven't got any either.	
+你能换一下这张10英镑的钞票吗，夫人？	Can you change this ten-pound note, madam?	
+恐怕我做不到。	I'm afraid I can't.	
+我也不能。	Neither can I.	
+我很抱歉，先生。	I'm very sorry, sir.	
+你必须下车。	You must get off the bus.	
+我们的乘客都不能改变这张便条。	None of our passengers can change this note.	
+他们都是百万富翁！	They're all millionaires!	
+除了我们。	Except us.	
+我有一些零钱。	I've got some small change.	
+我也是。	So have I.	
+敲门，敲门！	Knock, knock!	
+吉姆要喝什么？	What does Jim have to drink?	
+家里没有人吗？	Isn't there anyone at home?	
+我再敲一次，海伦。	I'll knock again, Helen.	
+一切都很安静。	Everything's very quiet.	
+我相信家里没有人。	I'm sure there's no one at home.	
+但这是不可能的。	But that's impossible.	
+卡罗尔和汤姆邀请我们吃午饭。	Carol and Tom invited us to lunch.	
+透过窗户看。	Look through the window.	
+你能看到什么吗？	Can you see anything?	
+什么都没有。	Nothing at all.	
+让我们试试后门。	Let's try the back door.	
+快看！每个人都在花园里。	Look! Everyone's in the garden.	
+你好，海伦。你好，吉姆。	Hello, Helen. Hello, Jim.	
+每个人都想在花园里吃午饭。	Everybody wants to have lunch in the garden.	
+这里又好又暖和。	It's nice and warm out here.	
+来喝点东西。	Come and have something to drink.	
+谢谢，卡罗尔。	Thanks, Carol.	
+请给我一杯啤酒好吗？	May I have a glass of beer please?	
+啤酒？	Beer?	
+没有剩下的了。	There's none left.	
+你可以喝点柠檬水。	You can have some lemonade.	
+柠檬水！	Lemonade!	
+别相信她，吉姆。	Don't believe her, Jim.	
+她只是在开玩笑。	She's only joking.	
+喝点啤酒！	Have some beer!	
+汤米的早餐	Tommy's breakfast	
+她在最后一句中所说的“改变”是什么意思？	What does she mean by 'change' in the last sentence?	
+今天早上我丈夫进餐厅的时候，	When my husband was going into the dining room this morning,	
+他把一些硬币掉在地上。	he dropped some coins on the floor.	
+到处都是硬币。	There were coins everywhere.	
+我们找了他们，但我们找不到他们。	We looked for them, but we could not find them all.	
+当我们吃早餐的时候，	While we were having breakfast,	
+我们的小男孩汤米在地板上发现了两个小硬币。	our little boy, Tommy, found two small coins on the floor.	
+他把它们都放进嘴里。	He put them both into his mouth.	
+我们都想拿到硬币，但为时已晚。	We both tried to get the coins, but it was too late.	
+汤米已经把了他们！	Tommy had already swallowed them!	
+那天早上晚些时候，当我做家务的时候，	Late that morning, when I was doing the housework,	
+我丈夫从办公室打电话给我。	My husband phoned me from the office.	
+“汤米怎么样？‘他问。	'How's Tommy?' he asked.	
+“我不知道，”我回答，	'I don't know,' I answered,	
+今天早上汤米去过厕所三次，但我还没有零钱！	'Tommy's been to the toilet three times this morning, but I haven't had any change yet!'	
+一个真实的故事	A true story	
+谁在黑暗中向小偷呼救？	Who called out to the thieves in the dark?	
+你喜欢故事吗？	Do you like stories?	
+我想告诉你一个真实的故事。	I want to tell you a true story.	
+一年前发生在我的一个朋友身上。	It happened to a friend of mine a year ago.	
+当我的朋友乔治在床上看书时，	While my friend, George, was reading in bed,	
+两个小偷爬上了他的厨房。	two thieves climbed into his kitchen.	
+在他们进屋后，	After they had entered the house,	
+他们走进餐厅。	they went into the dining room.	
+天很黑，所以他们打开了手电筒。	It was very dark, so they turned on a torch.	
+突然，他们听到身后有一个声音。	Suddenly, they heard a voice behind them.	
+“怎么了？怎么了？‘有人打电话来了。	'What's up? What's up?' someone called.	
+小偷扔下火把，尽快逃跑了。	The thieves dropped the torch and ran away as quickly as they could.	
+乔治听到噪音，迅速下楼。	George heard the noise and came downstairs quickly.	
+他打开灯，但他看不见任何人。	He turned on the light, but he couldn't see anyone.	
+小偷已经走了。	The thieves had already gone.	
+但乔治的鹦鹉亨利还在那里。	But George's parrot, Henry, was still there.	
+怎么了，乔治？他打电话来了。	What's up, George? he called.	
+“没有，亨利，”乔治说，笑了。	'Nothing, Henry,' George said and smiled.	
+”“回去睡觉吧。	'Go back to sleep.'	
+戴帽子的人	The man in a hat	
+为什么卡罗琳不马上认出顾客？	Why didn't Caroline recognize the customer straight away?	
+半小时前我在这里买了两本昂贵的字典，但我忘了带着。	I bought two expensive dictionaries here half an hour ago, but I forgot to take them with me.	
+谁为你服务的，先生？	Who served you, sir?	
+站在柜台后面的女士。	The lady who is standing behind the counter.	
+你买了哪些书？	Which books did you buy?	
+柜台上的书。	The books which are on the counter.	
+你半小时前给这位先生服务了吗，卡罗琳？	Did you serve this gentleman half an hour ago, Caroline?	
+他说他是买这些书的人。	He says he's the man who bought these books.	
+我不记得了。	I can't remember.	
+我服务的那个人戴着一顶帽子。	The man who I served was wearing a hat.	
+你有帽子吗，先生？	Have you got a hat, sir?	
+是的，我有。	Yes, I have.	
+你能戴上它吗？	Would you put it on, please?	
+好吧。	All right.	
+卡罗琳，这就是你服务的那个人吗？	Is this the man that you served, Caroline?	
+是的。	Yes.	
+我现在认识他了。	I recognize him now.	
+去澳大利亚的旅行	A trip to Australia	
+那个留胡子的人是谁？	Who is the man with the beard?	
+听着，斯科特。	Look, Scott.	
+这是我去澳大利亚旅行时拍的一张照片。	This is a photograph I took during my trip to Australia.	
+让我看看，迈克。	Let me see it, Mike.	
+这是一张好照片。	This is a good photograph.	
+这些人是谁？	Who are these people?	
+他们是我在旅行中遇到的人。	They're people I met during the trip.	
+那是我们旅行的船。	That's the ship we travelled on.	
+多漂亮的船啊！	What a beautiful ship!	
+这是谁？	Who's this?	
+这就是我告诉过你的那个人。	That's the man I told you about.	
+记得吗？	Remember?	
+啊是的。	Ah yes.	
+在澳大利亚给你工作的人。	The one who offered you a job in Australia.	
+没错。	That's right.	
+这是谁？	Who's this?	
+猜猜看！	Guess!	
+不是你，是吗？	It's not you, is it?	
+没错。	That's right.	
+我在旅行中留了胡子，但当我回家的时候，我把它剃了。	I grew a beard during the trip, but I shaved it off when I came home.	
+你为什么把它刮掉？	Why did you shave it off?	
+我妻子不喜欢！	My wife didn't like it!	
+喝两杯茶	Tea for two	
+苏珊自己喝茶吗？	Does Susan have tea by herself?	
+你不能进来喝茶吗，彼得？	Can't you come in and have tea now, Peter?	
+还没有。	Not yet.	
+我必须先给花园浇水。	I must water the garden first.	
+你现在必须浇水吗？	Do you have to water it now?	
+恐怕我必须。	I'm afraid I must.	
+看看它！	Look at it!	
+太干了。	It's terribly dry.	
+真讨厌！	What a nuisance!	
+去年夏天也很干燥。	Last summer it was very dry, too.	
+你不记得了吗？	Don't you remember?	
+我每天都得浇水。	I had to water it every day.	
+好吧，我自己喝茶。	Well, I'll have tea by myself.	
+太快了！	That was quick!	
+你已经完成了吗？	Have you finished already?	
+是的。	Yes.	
+看着窗外。	Look out of the window.	
+下雨了！	It's raining!	
+这意味着你不需要给花园浇水。	That means you don't need to water the garden.	
+这是一个令人愉快的惊喜。	That was a pleasant surprise.	
+这意味着我可以喝茶。	It means I can have tea, instead.	
+一个著名的女演员	A famous actress	
+谁只有二十九岁，为什么这么不清楚？	Who is only twenty-nine, and why is it so unclear?	
+你能认出那个女人吗，丽兹？	Can you recognize that woman, Liz?	
+我想我可以，凯特。	I think I can, Kate.	
+一定是凯伦·马什，女演员。	It must be Karen Marsh, the actress.	
+我想是的。	I thought so.	
+她旁边的那个是谁？	Who's that beside her?	
+那一定是康拉德·雷维斯。	That must be Conrad Reeves.	
+康拉德·雷维斯，演员？	Conrad Reeves, the actor?	
+不可能。	It can't be.	
+让我再看看。	Let me have another look.	
+我觉得你是对的！	I think you're right!	
+他不是她的第三任丈夫吗？	Isn't he her third husband?	
+不。	No.	
+他一定是她的第四个或第五个。	He must be her fourth or fifth.	
+凯伦·马什看起来不老吗！	Doesn't Karen Marsh look old!	
+她知道，不是吗！	She does, doesn't she!	
+我听说她二十九岁，但她必须至少四十岁。	I read she's twenty-nine, but she must be at least forty.	
+我相信她是。	I'm sure she is.	
+当我还在学校的时候，她是一位著名的女演员。	She was a famous actress when I was still at school.	
+那是很久以前的事了，不是吗？	That was a long time ago, wasn't it?	
+不是很久以前！	Not that long ago!	
+我自己不超过二十九岁。	I'm not more than twenty-nine myself.	
+每小时七十英里	Seventy miles an hour	
+安建议她丈夫下次做什么？	What does Ann advise her husband to do next time?	
+看，加里！	Look, Gary!	
+那个警察在向你挥手。	That policeman's waving to you.	
+他想让你停下来。	He wants you to stop.	
+你觉得你在哪里？	Where do you think you are?	
+在赛道上？	On a race track?	
+你一定是以每小时七十英里的速度开车的。	You must have been driving at seventy miles an hour.	
+我不能去。	I can't have been.	
+当我超过你的时候我在做80。	I was doing eighty when I overtook you.	
+你没看到限速吗？	Didn't you see the speed limit?	
+恐怕我没有，警官。	I'm afraid I didn't, officer.	
+我一定是在做梦。	I must have been dreaming.	
+他不是在做梦，警官。	He wasn't dreaming, officer.	
+我在告诉他慢慢开车。	I was telling him to drive slowly.	
+这就是为什么我没有看到标志。	That's why I didn't see the sign.	
+让我看看你的驾驶执照。	Let me see your driving licence.	
+这次我不会向你收费的。	I won't charge you this time.	
+但你最好不要再做了！	But you'd better not do it again!	
+谢谢。	Thank you.	
+我肯定会更小心的。	I'll certainly be more careful.	
+我叫你慢慢开车的，加里。	I told you to drive slowly, Gary.	
+你总是告诉我开车慢点，亲爱的。	You always tell me to drive slowly, darling.	
+好吧，下次你最好接受我的建议！	Well, next time you'd better take my advice!	
+别这么肯定！	Don't be so sure!	
+决定度假有什么问题？	What's the problem about deciding on a holiday?	
+今年你打算在哪里度假，加里？	Where are you going to spend your holidays this year, Gary?	
+我们可以出国。	We may go abroad.	
+我不确定。	I'm not sure.	
+我妻子想去埃及。	My wife wants to go to Egypt.	
+我也想去那里。	I'd like to go there, too.	
+我们不能下决心。	We can't make up our minds.	
+你是海运还是空运？	Will you travel by sea or by air?	
+我们可以乘船旅行。	We may travel by sea.	
+它更便宜，不是吗？	It's cheaper, isn't it?	
+它可能更便宜，但需要很长时间。	It may be cheaper, but it takes a long time.	
+我相信你会玩得很开心的。	I'm sure you'll enjoy yourselves.	
+别这么肯定。	Don't be so sure.	
+我们可能哪儿也不去。	We might not go anywhere.	
+我妻子总是担心得太多。	My wife always worries too much.	
+谁来照顾狗？	Who's going to look after the dog?	
+谁来照顾房子？	Who's going to look after the house?	
+谁来照看花园？	Who's going to look after the garden?	
+我们每年都有这个问题。	We have this problem every year.	
+最后，我们呆在家里照顾一切！	In the end, we stay at home and look after everything!	
+杯子很干净。	The cup is clean.	
+书在哪里？	Where are the books?	
+史密斯夫人的客厅很大。	Mrs. Smith's living room is large.	
+客厅里有台电视机。	There is a television in the room.	
+电视机靠近窗子。	The television is near the window.	
+电视机上放着几本杂志。	There are some magazines on the television.	
+客厅里有张桌子。	There is a table in the room.	
+桌上放着几份报纸。	There are some newspapers on the table.	
+客厅里有几把扶手椅。	There are some armchairs in the room.	
+那些扶手椅靠近桌子。	The armchairs are near the table.	
+客厅里有台立体声音响。	There is a stereo in the room.	
+音响靠近门。	The stereo is near the door.	
+音响上面有几本书。	There are some books on the stereo.	
+画挂在墙上。	The pictures are on the wall.	
+画挂在墙上。	The pictures are on the wall.	
+耸人听闻的消息！	Sensational news!	
+凯伦·马什为什么想退休？	What reasons did Karen Marsh give for wanting to retire?	
+你刚拍了一部新电影吗，马什小姐？	Have you just made a new film, Miss Marsh?	
+是的，我有。	Yes, I have.	
+你要再做一个吗？	Are you going to make another?	
+不，我没有。	No, I'm not.	
+我要退休了。	I'm going to retire.	
+我觉得很累。	I feel very tired.	
+我很久不想再拍一部电影了。	I don't want to make another film for a long time.	
+我们买份报纸吧，丽兹。	Let's buy a newspaper, Liz.	
+听着！	Listen to this!	
+凯伦·马什：耸人听闻的消息！	'Karen Marsh: Sensational News!	
+我们的记者艾伦·琼斯。	By our reporter, Alan Jones.	
+凯伦·马什今天到达伦敦机场。	Karen Marsh arrived at London Airport today.	
+她穿着一件蓝色的连衣裙和一件貂皮大衣。	She was wearing a blue dress and a mink coat.	
+她告诉我她刚拍了一部新电影。	She told me she had just made a new film.	
+她说她不会再做一个了。	she said she was not going to make another.	
+她说她要退休了。	She said she was going to retire.	
+她告诉记者，她感到很累，很长一段时间不想再拍一部电影。	She told reporters she felt very tired and didn't want to make another film for a long time.'	
+我想知道为什么！	I wonder why!	
+最新的报告	The latest report	
+凯伦·马什会退休吗？	Is Karen Marsh going to retire, do you think?	
+你真的要退休了吗，马什小姐？	Are you really going to retire, Miss Marsh?	
+我可以。	I may.	
+我无法下定决心。	I can't make up my mind.	
+我得问问我未来的丈夫。	I will have to ask my future husband.	
+他不让我再拍一部电影。	He won't let me make another film.	
+你未来的丈夫，马什小姐？	Your future husband, Miss Marsh?	
+是的。	Yes.	
+让我把他介绍给你。	Let me introduce him to you.	
+他叫卡洛斯。	His name is Carlos.	
+我们下周要结婚了。	We're going to get married next week.	
+看，丽兹！	Look, Liz!	
+这是另一份关于凯伦·马什的报告。	Here's another report about Karen Marsh.	
+听着：凯伦·马什：最新的。	Listen: 'Karen Marsh: The latest.	
+今天在她的伦敦酒店，马什小姐告诉记者，她可能会退休。	At her London Hotel today Miss Marsh told reporters she might retire.	
+她说她无法下定决心。	She said she couldn't make up her mind.	
+她说她得问问她未来的丈夫。	She said she would have to ask her future husband.	
+她说她未来的丈夫不会让她再拍一部电影。	She said her future husband would not let her make another film.	
+然后她把我们介绍给卡洛斯，告诉我们他们下周会结婚。	Then she introduced us to Carlos and told us they would get married next week.'	
+这是个耸人听闻的消息，不是吗，凯特？	That's sensational news, isn't it, Kate?	
+当然是。	It certainly is.	
+他将是她的第六任丈夫！	He'll be her sixth husband!	
+一个愉快的梦	A pleasant dream	
+如果朱莉有钱，她想做什么？	What would Julie like to do, if she had the money?	
+你在做足球池吗，大脑？	Are you doing the football pools, Brain?	
+是的，我快完成了，朱莉。	Yes, I've nearly finished, Julie.	
+我相信这周我们会赢的。	I'm sure we'll win something this week.	
+你总是这么说，但我们什么也赢不了！	You always say that, but we never win anything!	
+如果你赢了很多钱，你会怎么做？	What will you do if you win a lot of money?	
+如果我赢了很多钱，我会给你买一件貂皮大衣。	If I win a lot of money I'll buy you a mink coat.	
+我不想要貂皮大衣！	I don't want a mink coat!	
+我想看看这个世界。	I want to see the world.	
+好吧。	All right.	
+如果我们赢了很多钱，我们将环游世界，我们将住在最好的酒店。	If we win a lot of money we'll travel round the world and we'll stay at the best hotels.	
+然后我们回家在乡下买一栋大房子。	Then we'll return home and buy a big house in the country.	
+我们会有一个美丽的花园。。。	We'll have a beautiful garden and...	
+但如果我们把所有的钱都花光了，我们就会再次贫穷。	But if we spend all that money we'll be poor again.	
+那我们怎么办？	What'll we do then?	
+如果我们把所有的钱都花光了，我们就会再赢一次足球池。	If we spend all the money we'll try and win the football pools again.	
+这是一个愉快的梦，但一切都取决于‘如果‘！	It's a pleasant dream but everything depends on 'if' !	
+是你吗，约翰？	Is that you, John?	
+约翰·史密斯格雷厄姆·特纳认为他在和哪个说话？	Which John Smith does Graham Turner think he is talking to?	
+是你吗，约翰？	Is that you, John?	
+是的，说话。	Yes, speaking.	
+告诉玛丽我们今晚晚饭要迟到了。	Tell Mary we'll be late for dinner this evening.	
+恐怕我不明白。	I'm afraid I don't understand.	
+玛丽没有告诉你吗？	Hasn't Mary told you?	
+她邀请夏洛特和我今晚共进晚餐。	She invited Charlotte and me to dinner this evening.	
+我说我六点会在你家，但老板想让我做一些额外的工作。	I said I would be at your house at six o'clock, but the boss wants me to do some extra work.	
+我得呆在办公室。	I'll have to stay at the office.	
+我不知道什么时候结束。	I don't know when I'll finish.	
+哦，顺便问一下，我妻子想知道玛丽是否需要帮助。	Oh, and by the way, my wife wants to know if Mary needs any help.	
+我不知道你在说什么。	I don't know what you're talking about.	
+那是约翰史密斯，不是吗？	That is John Smith, isn't it?	
+是的，我是约翰·史密斯。	Yes, I'm John Smith.	
+你是约翰·史密斯，工程师，不是吗？	You are John Smith, the engineer, aren't you?	
+没错。	That's right.	
+你在海外工程公司工作，不是吗？	You work for the Overseas Engineering Company, don't you?	
+不，我没有。	No, I don't.	
+我是电话工程师约翰史密斯，我正在修理你的电话线。	I'm John Smith the telephone engineer and I'm repairing your telephone line.	
+莎莉的第一次火车旅行	Sally's first train ride	
+为什么妈妈很尴尬？	Why was the mother embarrassed?	
+上周，我四岁的女儿莎莉被邀请参加一个儿童聚会。	Last week, my four-year-old daughter, Sally, was invited to a children's party.	
+我决定乘火车去接她。	I decided to take her by train.	
+莎莉很兴奋，因为她以前从未坐过火车。	Sally was very excited because she had never travelled on a train before.	
+她坐在窗户附近，问她所看到的一切。	She sat near the window and asked questions about everything she saw.	
+突然，一位中年女士上了火车，坐在莎莉对面。	Suddenly, a middle-age lady got on the train and sat opposite Sally.	
+“嘿，小姑娘，”她说。	'Hello, little girl,' she said.	
+莎莉没有回答，而是好奇地看着她。	Sally did not answer, but looked at her curiously.	
+这位女士穿着一件蓝色的外套和一顶又大又有趣的帽子。	The lady was dressed in a blue coat and a large, funny hat.	
+火车离开车站后，这位女士打开手提包，拿出她的粉末紧凑型。	After the train had left the station, the lady opened her handbag and took out her powder compact.	
+然后她开始化妆。	She then began to make up her face.	
+“你为什么这么做？‘莎莉问。	'Why are you doing that?' Sally asked.	
+“为了让自己变得漂亮，”那位女士回答。	'To make myself beautiful,' the lady answered.	
+她收起了她的紧凑型，亲切地笑了笑。	She put away her compact and smiled kindly.	
+“但是你还是很丑，”莎莉说。	'But you are still ugly,' Sally said.	
+莎莉很有趣，但我很尴尬！	Sally was amused, but I was very embarrassed!	
+穿过树林	A walk through the woods	
+牌子上的单词有什么好笑的？	What was so funny about the words on the sign?	
+我住在一个非常古老的城镇，周围是美丽的树林。	I live in a very old town which is surrounded by beautiful woods.	
+这是一个著名的风景区。	It is a famous beauty spot.	
+星期天，数百人从城里来看我们的城镇，穿过树林。	On Sundays, hundreds of people come from the city to see our town and to walk through the woods.	
+游客被要求保持树林的干净和整洁。	Visitors have been asked to keep the woods clean and tidy.	
+垃圾篮子已经放在树下，但人们仍然把垃圾到处扔。	Litter baskets have been placed under the trees, but people still throw their rubbish everywhere.	
+上周三，我去树林里散步。	Last Wednesday, I went for a walk in the woods.	
+我看到的让我很难过。	What I saw made me very sad.	
+我数了七辆旧车和三台旧冰箱。	I counted seven old cars and three old refrigerators.	
+小篮子是空的，地上铺满了纸，	The little baskets were empty and the ground was covered with pieces of paper,	
+烟头，旧轮胎，空瓶子和生锈的罐头。	cigarette ends, old tyres, empty bottles and rusty tins.	
+在垃圾中，我发现了一个牌子，上面写着：“在这些树林里扔垃圾的任何人都会被起诉！	Among the rubbish, I found a sign which said, 'Anyone who leaves litter in these woods will be prosecuted!'	
